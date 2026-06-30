@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Model weights (too large for GitHub — download from Kaggle)
+ticket_classifier/model/model.safetensors
+ticket_classifier/model/training_args.bin
+
+# Auto-generated runtime files
+pipeline/pipeline.log
+pipeline/.last_run_state.json
+
+# OS
+.DS_Store
+Thumbs.db
